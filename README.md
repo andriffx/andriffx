@@ -19,9 +19,12 @@
 
 # Hey, I'm Andrianzah.
 
-**Network Engineering · Infrastructure · Automation · Development**
+**Network Engineer who loves to code.**
 
-Building infrastructure. Automating workflows.  
+Passionate about infrastructure, automation,
+and building practical software solutions.
+
+Building infrastructure. Automating workflows.
 Engineering practical solutions.
 
 [![GitHub](https://img.shields.io/badge/GitHub-andriffx-181717?style=flat-square&logo=github)](https://github.com/andriffx)
